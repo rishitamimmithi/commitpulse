@@ -1,0 +1,21 @@
+# Training repositories (owner/repo). Mid-sized, active, mostly Python/JS/TS.
+# Start with the first 5 to check the pipeline, then use all of them.
+# Several use Conventional Commits ("feat: ...") which gives free labels for the classifier.
+pallets/click
+pallets/flask
+psf/requests
+encode/httpx
+tiangolo/typer
+fastapi/fastapi
+pydantic/pydantic
+python-poetry/poetry
+pytest-dev/pytest
+scrapy/scrapy
+axios/axios
+expressjs/express
+vitejs/vite
+vuejs/core
+angular/angular-cli
+nestjs/nest
+conventional-changelog/commitlint
+semantic-release/semantic-release

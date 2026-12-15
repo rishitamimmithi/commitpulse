@@ -1,0 +1,9 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+python-dotenv>=1.0
+numpy>=1.26
+scikit-learn>=1.4
+lightgbm>=4.3
+joblib>=1.4
+google-genai>=1.0   # optional, only used when GEMINI_API_KEY is set
